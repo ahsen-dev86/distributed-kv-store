@@ -1,0 +1,14 @@
+{
+  "replication_factor": 2,
+  "virtual_nodes": 40,
+  "heartbeat_interval": 1.0,
+  "failure_timeout": 3.5,
+  "anti_entropy_interval": 6.0,
+  "worker_threads": 128,
+  "nodes": [
+    {"id": "node1", "host": "127.0.0.1", "port": 5001},
+    {"id": "node2", "host": "127.0.0.1", "port": 5002},
+    {"id": "node3", "host": "127.0.0.1", "port": 5003},
+    {"id": "node4", "host": "127.0.0.1", "port": 5004}
+  ]
+}
